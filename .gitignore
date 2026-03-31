@@ -1,0 +1,15 @@
+# Python 
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos Virtuales
+venv/
+vnev/
+ENV/
+env/
+
+# PyInstaller y Ccompilación
+build/
+*.spec
+make_icon.py
